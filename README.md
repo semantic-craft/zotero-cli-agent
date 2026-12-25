@@ -33,7 +33,7 @@ A few related projects you may have seen — `zsearch` was built because we need
 - **[`jbaiter/zotero-cli`](https://github.com/jbaiter/zotero-cli)** — the original Python CLI for the Zotero web API. Last code commit August 2017; predates MCP, modern multilingual embeddings, Crossref v3 ergonomics, and the Chinese-language scholarly workflows most non-US users need today.
 - **[`54yyyu/zotero-mcp`](https://github.com/54yyyu/zotero-mcp)** — actively maintained ChromaDB-backed MCP server. We chose a different vector store after hitting an "embedding-function-conflict → reset collection" branch under concurrent MCP processes that wiped a 1448-item rebuild mid-flight (upstream issues [#103](https://github.com/54yyyu/zotero-mcp/issues/103) / [#104](https://github.com/54yyyu/zotero-mcp/issues/104)); your mileage may differ on smaller libraries or single-process workflows.
 
-`zsearch` is one BSD-3 CLI + your own API keys.
+`zsearch` is one local CLI + your own API keys.
 
 ## Install
 
@@ -247,7 +247,7 @@ The lifecycle bug we route around: the chroma client used by `zotero-mcp` calls 
 
 ## License
 
-[BSD 3-Clause](LICENSE) — academic-friendly, attribution required, no endorsement implied.
+[Semantic Craft No-Claude License 1.0 (Claude / Anthropic Prohibited)](LICENSE) — academic-friendly for everyone except Anthropic / Claude.
 
 ## Contributing
 
